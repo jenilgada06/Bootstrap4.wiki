@@ -76,8 +76,12 @@ Bootstrap 4 also requires a containing element to wrap site contents. There are 
 
 1. * The .container class provides a responsive fixed width container.
 
+     **Note**: Width (max-width) will change on different screen sizes.
+
      Refer Container.html file from code section
 
-2. * The .container-fluid class provides a full width container, spanning the entire width of the viewport.
+2. * The .container-fluid class provides a full width container, that will always span the entire width of the screen.
+
+     **Note **: Width is always 100%.
 
      Refer Container-Fluid.html file from code section
