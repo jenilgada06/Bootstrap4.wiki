@@ -3,7 +3,7 @@ Bootstrap 4 is the newest version of Bootstrap; with new components, faster styl
 
 Bootstrap 4 supports the latest and all major browsers and platforms. However, Internet Explorer 9 and down is not supported.
 
-Bootstrap 3 vs. Bootstrap 4
+### Bootstrap 3 vs. Bootstrap 4
 Bootstrap 4 is the newest version of Bootstrap; with new components, faster stylesheet and more responsiveness.
 
 ### Advantages of Bootstrap:
@@ -76,7 +76,7 @@ Bootstrap 4 also requires a containing element to wrap site contents. There are 
 
 The .container class provides a responsive fixed width container.
 The .container-fluid class provides a full width container, spanning the entire width of the viewport.
-
+<!---
 <div class="container">
   <h1>My First Bootstrap Page</h1>
   <p>This is some text.</p>
@@ -85,4 +85,4 @@ The .container-fluid class provides a full width container, spanning the entire 
 <div class="container-fluid">
   <h1>My First Bootstrap Page</h1>
   <p>This is some text.</p>
-</div>
+</div>----->
