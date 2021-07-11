@@ -74,10 +74,10 @@ The initial-scale=1 sets the initial zoom level when the page is first loaded by
 
 Bootstrap 4 also requires a containing element to wrap site contents. There are two container classes to choose from:
 
-1. The .container class provides a responsive fixed width container.
+1. * The .container class provides a responsive fixed width container.
 
-Refer Container.html file from code section
+     Refer Container.html file from code section
 
-2. The .container-fluid class provides a full width container, spanning the entire width of the viewport.
+2. * The .container-fluid class provides a full width container, spanning the entire width of the viewport.
 
-Refer Container-Fluid.html file from code section
+     Refer Container-Fluid.html file from code section
