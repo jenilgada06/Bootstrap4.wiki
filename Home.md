@@ -1,4 +1,4 @@
-Welcome to the Bootstrap4 wiki!
+### Welcome to the Bootstrap4 wiki!
 Bootstrap 4 is the newest version of Bootstrap; with new components, faster stylesheet and more responsiveness.
 
 Bootstrap 4 supports the latest and all major browsers and platforms. However, Internet Explorer 9 and down is not supported.
@@ -6,15 +6,15 @@ Bootstrap 4 supports the latest and all major browsers and platforms. However, I
 Bootstrap 3 vs. Bootstrap 4
 Bootstrap 4 is the newest version of Bootstrap; with new components, faster stylesheet and more responsiveness.
 
-Advantages of Bootstrap:
+### Advantages of Bootstrap:
 
 Easy to use
 Responsive features
 Mobile-first approach
 Browser compatibility
 
-Where to Get Bootstrap 4?
-There are two ways to start using Bootstrap 4 on your own web site.
+### How to Get Bootstrap 4?
+There are two ways to start using Bootstrap 4 in your application:
 
 Include Bootstrap 4 from a CDN
 Download Bootstrap 4 from getbootstrap.com
@@ -45,7 +45,7 @@ Navbar (for collapsible menus)
 Tooltips and popovers (also requires Popper.js for perfect positioning)
 Scrollspy for scroll behavior and navigation updates
 
-Create First Web Page With Bootstrap 4
+### Create First Web Page With Bootstrap 4
 1. Add the HTML5 doctype
 
 Bootstrap 4 uses HTML elements and CSS properties that require the HTML5 doctype.
