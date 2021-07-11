@@ -82,6 +82,6 @@ Bootstrap 4 also requires a containing element to wrap site contents. There are 
 
 2. * The .container-fluid class provides a full width container, that will always span the entire width of the screen.
 
-     **Note **: Width is always 100%.
+     **Note ** : Width is always 100%.
 
      Refer Container-Fluid.html file from code section
